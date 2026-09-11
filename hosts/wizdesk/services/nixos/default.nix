@@ -14,5 +14,6 @@
     ./scx.nix
     ./sunshine.nix
     ./unbound.nix
+    ./valheim.nix
   ];
 }
