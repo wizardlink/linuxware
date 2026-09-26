@@ -35,9 +35,4 @@ pkgs.writeShellScriptBin "start_services" ''
   # Clipboard manager
   #
   uwsm app -- ${pkgs.wl-clipboard}/bin/wl-paste --watch cliphist store &
-
-  #
-  # Service that syncs X11 and Wayland clipboards
-  #
-  uwsm app -- clipboard-sync
 ''
