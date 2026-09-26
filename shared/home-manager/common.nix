@@ -1,7 +1,6 @@
 {
   self,
   pkgs,
-  clipboard-sync,
   ...
 }:
 
@@ -69,7 +68,6 @@
     lazygit
 
     ## Desktop environment
-    clipboard-sync.packages.${pkgs.stdenv.hostPlatform.system}.default
     cliphist
     grim
     kdePackages.ark
