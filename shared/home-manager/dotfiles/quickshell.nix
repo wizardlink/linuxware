@@ -44,9 +44,9 @@
       };
 
       services = {
-        useFahrenheit = false;
-        useFahrenheitPerformance = false;
-        useTwelveHourClock = false;
+        weatherUnits = "Celsius";
+        sensorUnits = "Celsius";
+        clockFormat = "TwentyFourHour";
       };
     };
   };
