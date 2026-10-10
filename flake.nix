@@ -13,11 +13,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    clipboard-sync = {
-      url = "github:dnut/clipboard-sync";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     hyprland.url = "github:hyprwm/Hyprland";
 
     hydractify-bot.url = "github:hydractify/hydractify-bot";
