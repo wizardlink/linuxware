@@ -17,8 +17,8 @@ let
     '';
 
   rpc-bridge = pkgs.fetchzip {
-    url = "https://github.com/EnderIce2/rpc-bridge/releases/download/v1.4.1.3/bridge.zip";
-    hash = "sha256-hOjZX1WfZULIjqJXb6gcDz4lQmQUhN2DAU1T/7UhUag=";
+    url = "https://github.com/EnderIce2/rpc-bridge/releases/download/v1.4.0.1/bridge.zip";
+    hash = "sha256-bfGduu8DbhrPJXihTLlaKTiuBsDB6QRjQtF8zba/hO4=";
     stripRoot = false;
   };
 
