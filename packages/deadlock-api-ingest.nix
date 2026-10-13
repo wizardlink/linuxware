@@ -3,25 +3,27 @@
   rustPlatform,
   fetchFromGitHub,
   pkg-config,
+  protobuf,
   libpcap,
   openssl,
 }:
 
 rustPlatform.buildRustPackage rec {
   pname = "deadlock-api-ingest";
-  version = "v0.2.9";
+  version = "v0.4.1";
 
   src = fetchFromGitHub {
     owner = "deadlock-api";
     repo = "deadlock-api-ingest";
     rev = version;
-    hash = "sha256-EiZo+0+R2C45GwYlwxzXFc9PXKiMo6LxFAlGDz4LPfY=";
+    hash = "sha256-EgyqrodwOumL0MU1ED3ubv4M8pIiooa5EAPstFoQaB4=";
   };
 
-  cargoHash = "sha256-FTTed+i91VtzgA7CRHJx0GTKmvO7hAFDzFV4z8+mm0E=";
+  cargoHash = "sha256-HN2OWd7oyFoS+DmRep8aRNTNXIKr21HUXn36trNs2IA=";
 
   nativeBuildInputs = [
     pkg-config
+    protobuf
   ];
 
   buildInputs = [
