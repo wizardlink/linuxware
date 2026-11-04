@@ -19,9 +19,16 @@
 
     blink-cmp.url = "github:Saghen/blink.cmp";
 
+    caelestia-cli = {
+      url = "github:caelestia-dots/cli";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.caelestia-shell.follows = "caelestia-shell";
+    };
+
     caelestia-shell = {
       url = "github:caelestia-dots/shell";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.caelestia-cli.follows = "caelestia-cli";
     };
   };
 
@@ -76,7 +83,7 @@
         deadlock-api-ingest = pkgs.callPackage ./packages/deadlock-api-ingest.nix { };
         lmms = pkgs.callPackage ./packages/lmms/package.nix { };
         miraclecast = pkgs.callPackage ./packages/miraclecast.nix { };
-        ryubinx = pkgs.callPackage ./packages/ryubinx/package.nix { };
+        ryubing = pkgs.callPackage ./packages/ryubing/package.nix { };
         wb32dfu-udev-rules = pkgs.callPackage ./packages/wb32dfu-udev-rules { };
       };
 
