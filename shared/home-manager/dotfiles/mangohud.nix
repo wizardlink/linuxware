@@ -6,9 +6,13 @@
 
     settings = {
       # Limitations
-      fps_limit = 165;
-      #vsync = 1;     # Disables VSync
-      #gl_vsync = 0;  # - in OpenGL applications
+      fps_limit = [
+        166
+        0
+      ];
+      fps_limit_method = "early";
+      vsync = 1; # Disables VSync
+      gl_vsync = 0; # - in OpenGL applications
 
       # GPU Statistics
       gpu_core_clock = true;
@@ -49,7 +53,6 @@
 
       # IO Statistics
       io_read = true;
-      io_stats = true;
       io_write = true;
 
       # RAM Statistics
