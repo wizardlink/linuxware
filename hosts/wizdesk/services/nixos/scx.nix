@@ -1,9 +1,9 @@
 { pkgs, ... }:
 
 {
-  services.scx = {
+  services.scx-loader = {
     enable = true;
-    scheduler = "scx_cake";
+    config.default_sched = "scx_cake";
   };
 
   environment.systemPackages = with pkgs; [
